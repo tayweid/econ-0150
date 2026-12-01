@@ -1,10 +1,10 @@
 ---
-margin: {top: 1in, right: 1in, bottom: 1in, left: 1in}
+margin: {top: 0.75in, right: 0.5in, bottom: 0.5in, left: 0.5in}
 ---
 
 # ECON 0150 | Final Project
 
-### Guidelines
+## Guidelines
 
 The final project is your place to demonstrate your ability to analyze and communicate data, using at least one skill / concept from each of the six parts. You will select a dataset, conduct a comprehensive analysis, and present your findings through both a slide presentation and a written report. I’ll select some projects to be displayed on the course website after the semester has finished and used as references for future classes.
 
@@ -14,7 +14,7 @@ The project will build progressively over the semester. At the end of each Part,
 
 Make this your own and have fun with it! There are general guidelines, but don’t let the guidelines stop you from doing what interests you. Lets just have a quick chat about it.
 
-#### Timeline
+## Timeline
 
 **Parts 1 & 2 Project** | *Due Friday, October 16 at 5PM*
 
@@ -26,11 +26,7 @@ This semester the Part 1 and Part 2 projects are combined into a single submissi
 4. A summary of a single variable using an appropriate Part 1 tool (*bar chart, histogram, boxplot, line plot, etc.*), with a sentence or two describing what it shows.
 5. A visualization of a relationship between two or more variables using an appropriate Part 2 tool (*scatterplot, multiboxplot, grouped bar chart, etc.*), with a sentence or two describing what it shows.
 
-**Part 3 Project**
-
-- There is no Part 3 project.
-
-**Part 4 Project** | *Due date TBA*
+**Part 3 and 4 Project** | *Due Friday, November 20 at 5PM*
 
 - Build a regression model using the concepts in Part 4. Include:
   1. Your group members: 1-2 others (groups of 2-3)
@@ -39,15 +35,18 @@ This semester the Part 1 and Part 2 projects are combined into a single submissi
   4. A fitted model and its summary.
   5. An interpretation in words of the $\beta_0$ and $\beta_1$ coefficients and their p-values. Be as specific as you can. Write this so that someone who doesn’t understand your data can understand the model results.
 
-**Part 5 Project** | *Due date TBA*
+**Part 5 Project and Draft** | *Due Wednesday, December 9 at 5PM*
 
-- Build a regression model using a control variable. This can build on your Part 4 Project. Include all the same components as the Part 4 Project but with your updated model.
+- Build on your Part 4 Project by adding a control variable. Include all the same components as the Part 4 Project but with your updated model.
+- Send me a draft of your writeup and slides, including at least one figure.
 
-**Later**
+**Final Draft** | *Due Final Exam Period, Thursday December 8*
 
-- *Draft analysis (date TBA): Send me a draft of your writeup and slides, including at least one figure.*
-- *Final presentation (during the final exam period, date TBA): Present 1-2 slides, described below.*
-- *Written report and replication folder (due at the end of finals week, date TBA), described below.*
+- *Final presentation: Present 1-2 slides, described below.*
+- *Written report: Maximum 2 pages, described below.*
+- *Replication folder: Code and data that allows a reader to run your project, described below.*
+
+## Project Components
 
 #### Written Report (1-2 pages)
 
