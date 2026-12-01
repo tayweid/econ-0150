@@ -762,6 +762,13 @@ parts:
           file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-1/Exercise_5_1.ipynb
       - name: Homework 5.1
         kind: homework
+        due: Friday, Dec. 4 at 5PM
+        date: '2026-12-04'
+        links:
+        - label: Homework
+          file: parts/part-5-1/HW_5_1.pdf
+        - label: Notebook
+          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-1/Homework_5_1.ipynb
     - block: '5.2'
       nav: Interactions
       title: Interactions
@@ -784,6 +791,13 @@ parts:
           file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-2/Exercise_5_2.ipynb
       - name: Homework 5.2
         kind: homework
+        due: Friday, Dec. 4 at 5PM
+        date: '2026-12-04'
+        links:
+        - label: Homework
+          file: parts/part-5-2/HW_5_2.pdf
+        - label: Notebook
+          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-2/Homework_5_2.ipynb
     - block: '5.3'
       nav: Numerical
       title: Numerical Controls
@@ -804,6 +818,13 @@ parts:
         sub: Pittsburgh Housing Prices
       - name: Homework 5.3
         kind: homework
+        due: Friday, Dec. 11 at 5PM
+        date: '2026-12-11'
+        links:
+        - label: Homework
+          file: parts/part-5-3/HW_5_3.pdf
+        - label: Notebook
+          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-3/Homework_5_3.ipynb
     - block: '5.4'
       nav: Causation
       title: Causation, Controls, and Model Selection
