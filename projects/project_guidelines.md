@@ -35,12 +35,12 @@ This semester the Part 1 and Part 2 projects are combined into a single submissi
   4. A fitted model and its summary.
   5. An interpretation in words of the $\beta_0$ and $\beta_1$ coefficients and their p-values. Be as specific as you can. Write this so that someone who doesn’t understand your data can understand the model results.
 
-**Part 5 Project and Draft** | *Due Wednesday, December 9 at 5PM*
+**Part 5 Project and Draft** | *Due Tuesday, December 8 at 5PM*
 
-- Build on your Part 4 Project by adding a control variable. Include all the same components as the Part 4 Project but with your updated model.
-- Send me a draft of your writeup and slides, including at least one figure.
+- Build on your Part 4 Project by adding a control variable using a skill from Part 5. Include all the same components as the Part 4 Project but with your updated model.
+- Send me a draft of your writeup and slides.
 
-**Final Draft** | *Due Final Exam Period, Thursday December 8*
+**Final Draft** | *Due Final Exam Period, Thursday December 10*
 
 - *Final presentation: Present 1-2 slides, described below.*
 - *Written report: Maximum 2 pages, described below.*
