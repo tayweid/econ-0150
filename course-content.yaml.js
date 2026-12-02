@@ -818,8 +818,8 @@ parts:
         sub: Pittsburgh Housing Prices
       - name: Homework 5.3
         kind: homework
-        due: Friday, Dec. 11 at 5PM
-        date: '2026-12-11'
+        due: Friday, Dec. 4 at 5PM
+        date: '2026-12-04'
         links:
         - label: Homework
           file: parts/part-5-3/HW_5_3.pdf
