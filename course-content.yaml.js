@@ -762,8 +762,8 @@ parts:
           file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-1/Exercise_5_1.ipynb
       - name: Homework 5.1
         kind: homework
-        due: Friday, Dec. 4 at 5PM
-        date: '2026-12-04'
+        due: Tuesday, Dec. 8 at 5PM
+        date: '2026-12-08'
         links:
         - label: Homework
           file: parts/part-5-1/HW_5_1.pdf
@@ -791,8 +791,8 @@ parts:
           file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-2/Exercise_5_2.ipynb
       - name: Homework 5.2
         kind: homework
-        due: Friday, Dec. 4 at 5PM
-        date: '2026-12-04'
+        due: Tuesday, Dec. 8 at 5PM
+        date: '2026-12-08'
         links:
         - label: Homework
           file: parts/part-5-2/HW_5_2.pdf
@@ -818,8 +818,8 @@ parts:
         sub: Pittsburgh Housing Prices
       - name: Homework 5.3
         kind: homework
-        due: Friday, Dec. 4 at 5PM
-        date: '2026-12-04'
+        due: Tuesday, Dec. 8 at 5PM
+        date: '2026-12-08'
         links:
         - label: Homework
           file: parts/part-5-3/HW_5_3.pdf
