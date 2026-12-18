@@ -56,7 +56,7 @@ parts:
         video: fWk7LBDcfY8
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-1/Exercise_1_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-1/Exercise_1_1.ipynb
         - label: Coffee Shops
           file: data/Coffee_Shops.csv
       - name: Homework 1.1
@@ -67,7 +67,7 @@ parts:
         - label: Homework
           file: parts/part-1-1/HW_1_1.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-1/Homework_1_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-1/Homework_1_1.ipynb
         - label: Survey Data
           file: data/Survey_26F.csv
     - block: '1.2'
@@ -92,7 +92,7 @@ parts:
         sub: Customer Profiles
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-2/Exercise_1_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-2/Exercise_1_2.ipynb
         - label: Profiles
           file: data/Starbucks_Customer_Profiles_40k.csv
         video: 9lcLcB6k4dk
@@ -104,7 +104,7 @@ parts:
         - label: Homework
           file: parts/part-1-2/HW_1_2.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-2/Homework_1_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-2/Homework_1_2.ipynb
         - label: Survey Data
           file: data/Survey_26F.csv
     - block: '1.3'
@@ -132,7 +132,7 @@ parts:
         sub: Coffee Prices Over Time
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-3/Exercise_1_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-3/Exercise_1_3.ipynb
         - label: Monthly Prices
           file: data/Monthly_Coffee_Prices_dated.csv
         - label: Prices with CPI
@@ -146,7 +146,7 @@ parts:
         - label: Homework
           file: parts/part-1-3/HW_1_3.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-3/Homework_1_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-3/Homework_1_3.ipynb
         - label: US Real GDP
           file: data/us_real_gdp.csv
         - label: Monthly Prices
@@ -180,7 +180,7 @@ parts:
         sub: Coffee Shop Transactions
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-4/Exercise_1_4.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-4/Exercise_1_4.ipynb
         - label: Transactions
           file: data/Coffee_Sales_Reciepts.csv
         video: EXJ4KGV3xnA
@@ -192,7 +192,7 @@ parts:
         - label: Homework
           file: parts/part-1-4/HW_1_4.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-4/Homework_1_4.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-4/Homework_1_4.ipynb
         - label: Working Hours
           file: data/working_north_america.csv
         - label: Coffee Production
@@ -223,11 +223,11 @@ parts:
         sub: Coffee Consumption Per Capita
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-5/Exercise_1_5.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-5/Exercise_1_5.ipynb
         - label: Per Capita Consumption
           file: data/Coffee_Per_Cap.csv
         - label: Optional Reshaping
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-5/Exercise_1_5_optional.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-5/Exercise_1_5_optional.ipynb
         video: ummv01FLpmk
       - name: Homework 1.5
         kind: homework
@@ -237,13 +237,13 @@ parts:
         - label: Homework
           file: parts/part-1-5/HW_1_5.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-5/Homework_1_5.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-5/Homework_1_5.ipynb
         - label: Marriage Rates
           file: data/marriage_rates.csv
         - label: Optional Question
           file: parts/part-1-5/HW_1_5_optional.pdf
         - label: Optional Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-1-5/Homework_1_5_optional.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-1-5/Homework_1_5_optional.ipynb
         - label: Coffee Production
           file: data/coffee_prod_in_years.csv
     - checkpoint:
@@ -302,7 +302,7 @@ parts:
         sub: Bivariate Relationships
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-2-1/Exercise_2_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-2-1/Exercise_2_1.ipynb
       - name: Homework 2.1
         kind: homework
         due: Friday, Oct. 2 at 5PM
@@ -311,7 +311,7 @@ parts:
         - label: Homework
           file: parts/part-2-1/HW_2_1.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-2-1/Homework_2_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-2-1/Homework_2_1.ipynb
         - label: Coffee & Agriculture
           file: data/coffee_prod_agr.csv
     - block: '2.2'
@@ -339,7 +339,7 @@ parts:
         sub: Grouped Comparisons
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-2-2/Exercise_2_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-2-2/Exercise_2_2.ipynb
       - name: Homework 2.2
         kind: homework
         due: Friday, Oct. 9 at 5PM
@@ -348,7 +348,7 @@ parts:
         - label: Homework
           file: parts/part-2-2/HW_2_2.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-2-2/Homework_2_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-2-2/Homework_2_2.ipynb
         - label: Amazon Books
           file: data/amazon_book_sales.csv
         - label: Marriage Rates
@@ -378,7 +378,7 @@ parts:
         sub: Conditional Analysis
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-2-3/Exercise_2_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-2-3/Exercise_2_3.ipynb
       - name: Homework 2.3
         kind: homework
         due: Friday, Oct. 9 at 5PM
@@ -387,7 +387,7 @@ parts:
         - label: Homework
           file: parts/part-2-3/HW_2_3.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-2-3/Homework_2_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-2-3/Homework_2_3.ipynb
         - label: Amazon Books
           file: data/amazon_book_sales.csv
     - checkpoint:
@@ -443,7 +443,7 @@ parts:
         sub: Random Variables
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-1/Exercise_3_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-1/Exercise_3_1.ipynb
       - name: Homework 3.1
         kind: homework
         due: Friday, Oct. 23 at 5PM
@@ -452,7 +452,7 @@ parts:
         - label: Homework
           file: parts/part-3-1/HW_3_1.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-1/Homework_3_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-1/Homework_3_1.ipynb
     - block: '3.2'
       nav: Sampling & CLT
       title: Sampling and Central Limit Theorem
@@ -473,7 +473,7 @@ parts:
         sub: CLT Demonstration
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-2/Exercise_3_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-2/Exercise_3_2.ipynb
       - name: Homework 3.2
         kind: homework
         due: Friday, Oct. 23 at 5PM
@@ -482,7 +482,7 @@ parts:
         - label: Homework
           file: parts/part-3-2/HW_3_2.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-2/Homework_3_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-2/Homework_3_2.ipynb
     - block: '3.3'
       nav: Uncertainty
       title: Quantifying Uncertainty
@@ -502,7 +502,7 @@ parts:
         sub: Interactive Confidence Intervals
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-3/Exercise_3_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-3/Exercise_3_3.ipynb
       - name: Homework 3.3
         kind: homework
         due: Friday, Oct. 30 at 5PM
@@ -511,7 +511,7 @@ parts:
         - label: Homework
           file: parts/part-3-3/HW_3_3.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-3/Homework_3_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-3/Homework_3_3.ipynb
     - block: '3.4'
       nav: Simplest GLM
       title: The Simplest Linear Model
@@ -532,7 +532,7 @@ parts:
         sub: The Simplest GLM
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-4/Exercise_3_4.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-4/Exercise_3_4.ipynb
       - name: Homework 3.4
         kind: homework
         due: Friday, Oct. 30 at 5PM
@@ -541,7 +541,7 @@ parts:
         - label: Homework
           file: parts/part-3-4/HW_3_4.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-3-4/Homework_3_4.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-3-4/Homework_3_4.ipynb
     - checkpoint:
         description: MiniExam 3 covers everything in Part 3, focussing on testing your understanding of statistical
           concepts including random variables, sampling theory, confidence intervals, and hypothesis testing. MiniExams
@@ -594,7 +594,7 @@ parts:
         sub: Numerical Predictors
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-1/Exercise_4_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-1/Exercise_4_1.ipynb
       - name: Homework 4.1
         kind: homework
         due: Friday, Nov. 13 at 5PM
@@ -603,9 +603,9 @@ parts:
         - label: Homework
           file: parts/part-4-1/HW_4_1.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-1/Homework_4_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-1/Homework_4_1.ipynb
         - label: Solutions
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-1/Homework_4_1_sols.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-1/Homework_4_1_sols.ipynb
     - block: '4.2'
       nav: Categorical
       title: Categorical Predictors
@@ -625,7 +625,7 @@ parts:
         sub: Categorical Predictors
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-2/Exercise_4_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-2/Exercise_4_2.ipynb
       - name: Homework 4.2
         kind: homework
         due: Friday, Nov. 13 at 5PM
@@ -634,9 +634,9 @@ parts:
         - label: Homework
           file: parts/part-4-2/HW_4_2.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-2/Homework_4_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-2/Homework_4_2.ipynb
         - label: Solutions
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-2/Homework_4_2_sols.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-2/Homework_4_2_sols.ipynb
     - block: '4.3'
       nav: Diagnostics
       title: Model Diagnostics
@@ -656,7 +656,7 @@ parts:
         sub: Model Assumptions
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-3/Exercise_4_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-3/Exercise_4_3.ipynb
       - name: Homework 4.3
         kind: homework
         due: Friday, Nov. 20 at 5PM. Solutions are posted as a study guide.
@@ -665,9 +665,9 @@ parts:
         - label: Homework
           file: parts/part-4-3/HW_4_3.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-3/Homework_4_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-3/Homework_4_3.ipynb
         - label: Solutions
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-3/Homework_4_3_sols.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-3/Homework_4_3_sols.ipynb
     - block: '4.4'
       nav: Timeseries
       title: The Problem of Timeseries
@@ -687,7 +687,7 @@ parts:
         sub: The Problem of Timeseries
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-4/Exercise_4_4.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-4/Exercise_4_4.ipynb
       - name: Homework 4.4
         kind: homework
         due: Friday, Nov. 20 at 5PM. Solutions are posted as a study guide.
@@ -696,9 +696,9 @@ parts:
         - label: Homework
           file: parts/part-4-4/HW_4_4.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-4/Homework_4_4.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-4/Homework_4_4.ipynb
         - label: Solutions
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-4-4/Homework_4_4_sols.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-4-4/Homework_4_4_sols.ipynb
     - checkpoint:
         description: 'MiniExam 4 will test your understanding of everything in Part 4: numerical predictors, categorical
           predictors, model diagnostics, and timeseries.'
@@ -759,7 +759,7 @@ parts:
         sub: Gender Wage Gap
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-1/Exercise_5_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-5-1/Exercise_5_1.ipynb
       - name: Homework 5.1
         kind: homework
         due: Tuesday, Dec. 8 at 5PM
@@ -768,7 +768,7 @@ parts:
         - label: Homework
           file: parts/part-5-1/HW_5_1.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-1/Homework_5_1.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-5-1/Homework_5_1.ipynb
     - block: '5.2'
       nav: Interactions
       title: Interactions
@@ -788,7 +788,7 @@ parts:
         sub: Gender Wage Gap
         links:
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-2/Exercise_5_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-5-2/Exercise_5_2.ipynb
       - name: Homework 5.2
         kind: homework
         due: Tuesday, Dec. 8 at 5PM
@@ -797,7 +797,7 @@ parts:
         - label: Homework
           file: parts/part-5-2/HW_5_2.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-2/Homework_5_2.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-5-2/Homework_5_2.ipynb
     - block: '5.3'
       nav: Numerical
       title: Numerical Controls
@@ -824,7 +824,7 @@ parts:
         - label: Homework
           file: parts/part-5-3/HW_5_3.pdf
         - label: Notebook
-          file: https://colab.research.google.com/github/tayweid/econ-0150/blob/main/parts/part-5-3/Homework_5_3.ipynb
+          file: https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-5-3/Homework_5_3.ipynb
     - block: '5.4'
       nav: Causation
       title: Causation, Controls, and Model Selection

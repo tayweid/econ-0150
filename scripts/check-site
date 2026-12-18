@@ -49,7 +49,8 @@ FORBIDDEN_PATH_MARKERS = [
   ['/', 'Users', '/'].join,
   ['C:', 'Users', ''].join('/'),
   ['..', 'ECON_0150'].join('/'),
-  ['..', 'econ-0150'].join('/')
+  ['..', 'econ-0150'].join('/'),
+  ['..', 'econ0150'].join('/')
 ].freeze
 
 errors = []

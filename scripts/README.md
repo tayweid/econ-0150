@@ -1,8 +1,8 @@
 # ECON 0150 maintenance commands
 
 This repository owns both the public-safe course sources and the files served by GitHub
-Pages. Restricted MiniExams, grading material, and student data stay in the separate
-private `ECON_0150` repository.
+Pages. Keep private assessment drafts and course plans in Checkpoints. Student records
+and administrative files stay outside Git.
 
 There is no site build. The part pages render `course-content.yaml.js` in the browser
 (see `COURSE_CONTENT.md`). Before committing a content change, run both read-only checks:
