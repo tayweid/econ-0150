@@ -1,0 +1,528 @@
+<!doctype html>
+<!-- Unlinked Fall 2026 mockup. Open beside the course files and the sibling site checkout.
+     The answers below are a snapshot of syllabus/Syllabus.md. Parts and dates use the course YAML. -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ECON 0150 | Economic Data Analysis</title>
+<link rel="stylesheet" href="../tayweid.github.io/course-assets/course.css">
+<link rel="icon" href="../tayweid.github.io/course-assets/icon.svg">
+<style>
+    /* Graphite paper and web palettes, limited to this preview. */
+    :root { color-scheme: dark; --caption: #b5b5b5; }
+    :root[data-theme="light"] {
+        color-scheme: light;
+        --bg: white; --fg: #333; --white: #1a1a1a; --caption: #5f5f5f;
+        --mid: #f4f4f4; --rule: #ddd; --link: #2e63c9;
+    }
+    [hidden] { display: none !important; }
+    body { font-size: 17px; line-height: 1.45; overflow-wrap: anywhere; }
+    main { max-width: 828px; margin: auto; padding: clamp(12px, 3vw, 24px); }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+    p, p:hover { transition: none; color: inherit; font-size: inherit; margin: 0; line-height: inherit; }
+    h2, h3 { color: var(--white); margin: 0; line-height: 1.2; }
+    h2 { font-size: 27px; }
+    h3 { font-size: 21px; }
+    button, input { color: inherit; font: inherit; background: none; border: 0; }
+    button, summary { cursor: pointer; }
+    svg { width: 18px; height: 18px; flex: none; stroke: currentColor; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .tools, .tools a, .tools button, .search, nav, nav a, .files { display: flex; align-items: center; }
+    .tools { gap: 12px; color: var(--caption); font-size: 15px; }
+    .tools a { gap: 6px; }
+    .tools button { padding: 6px; }
+    .tools button:hover { color: var(--link); }
+    .tools .code { margin-right: auto; font-weight: 600; letter-spacing: .06em; color: var(--caption); }
+    .code span { letter-spacing: normal; font-weight: 300; }
+    [data-theme="light"] .sun, [data-theme="dark"] .moon { display: none; }
+    h1.title { margin: 6px 0 18px; font-size: clamp(24px, 5.5vw, 39px); line-height: 1.12; }
+    .search { padding: 0 14px; border: 1px solid var(--rule); background: var(--mid); border-radius: 9px; gap: 10px; color: var(--caption); }
+    .search:focus-within { outline: 2px solid var(--link); outline-offset: -1px; background: var(--bg); }
+    .search input { min-width: 0; width: 100%; padding: 10px 0; color: var(--white); outline: none; }
+    .search input::placeholder { color: var(--caption); opacity: 1; }
+    nav { position: sticky; top: 0; z-index: 3; background: var(--bg); gap: clamp(16px, 4vw, 36px); border-bottom: 1px solid var(--rule); margin-top: 6px; }
+    nav a { padding: 12px 0; gap: 7px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--caption); font-weight: 600; }
+    nav a:hover { color: var(--link); text-decoration: none; }
+    nav a[aria-current] { color: var(--link); border-color: currentColor; }
+    section { margin-top: 10px; }
+    .eyebrow { margin: 24px 0 6px; font: 600 13px/1.2 var(--font-body); letter-spacing: .11em; text-transform: uppercase; color: var(--caption); }
+    details, .row { border-bottom: 1px solid var(--rule); }
+    summary, .row { display: flex; align-items: center; gap: 12px; padding: 13px 2px; color: var(--white); font: 400 clamp(18px, 3vw, 21px)/1.3 var(--font-heading); list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary:hover, details[open] summary, .row:hover { color: var(--link); text-decoration: none; }
+    summary::after, .row::after { content: ''; flex: none; width: 8px; height: 8px; border: solid var(--link); border-width: 0 1.5px 1.5px 0; margin: 0 6px 3px auto; transform: rotate(45deg); }
+    details[open] summary::after { transform: rotate(225deg); margin-bottom: -3px; }
+    details > div { max-width: 72ch; padding: 0 18px 18px 2px; }
+    details p + p, .files { margin-top: 9px; }
+    .files { flex-wrap: wrap; gap: 6px; }
+    .files .download-link { font: 600 15px/1.35 var(--font-body); color: var(--link); padding: 5px 9px; background: var(--mid); white-space: normal; }
+    .files .download-link:hover { color: var(--bg); background: var(--link); text-decoration: none; }
+    .weights { display: grid; grid-template-columns: repeat(auto-fit, minmax(114px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    .weights b { display: block; font: 26px var(--font-heading); color: var(--link); }
+    .row::after { transform: rotate(-45deg); margin-bottom: 0; }
+    .row small { flex: none; width: 64px; color: var(--link); font: 600 16px var(--font-body); }
+    .row em { display: block; margin-top: 2px; font: 300 16px/1.3 var(--font-body); color: var(--caption); }
+    .hours { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .hours p { margin-top: 16px; font-size: 16px; color: var(--caption); }
+    .hours strong { display: block; font: 19px/1.35 var(--font-heading); color: var(--white); }
+    .hours + details { margin-top: 24px; border-top: 1px solid var(--rule); }
+    #status { margin: 16px 0; color: var(--caption); }
+    #part { margin-top: 20px; }
+    #part .subtitle-text { margin: 5px 0 16px; }
+    #part article { margin: 30px 0; scroll-margin-top: 69px; }
+    #part h3 + p { margin: 6px 0 15px; }
+    #part .bc { margin: 0; border: 1px solid var(--rule); border-radius: 12px; }
+    #part .bc-ephead { display: block; }
+    #part .bc-epdesc { display: block; }
+    #part .bc-play::before { border-left-color: white; }
+    #part .bc-steps { display: block; width: 100%; margin: auto; }
+    #part .bc-step { display: grid; grid-template-columns: 12px minmax(0,1fr); padding: 8px 0; --dot: 20px; }
+    #part .bc-dot { margin-top: 6px; border-color: var(--caption); }
+    #part .bc-to-next::after { border-color: var(--rule); }
+    #part .bc-head { display: block; }
+    #part .bc-name { display: block; font-size: 19px; }
+    #part .bc-head > small { display: block; color: var(--caption); font-size: 15px; }
+    #part .files { margin-top: 6px; }
+    #part .download-link { font-size: 14px; }
+    #part h2:focus, #part article:focus { outline: none; }
+    @media (max-width: 610px) {
+        nav { justify-content: space-between; gap: 4px; font-size: clamp(14px, 3.8vw, 16px); }
+        nav svg { display: none; }
+        .hours { grid-template-columns: 1fr; gap: 18px; }
+        .hours p { display: grid; grid-template-columns: 6.5em 1fr; margin-top: 8px; font-size: 15px; }
+        .hours strong { font-size: 17px; }
+        .hours p span { grid-column: 2; }
+        #part .bc { display: block; }
+        #part .bc-episode { border-right: 0; border-bottom: 1px solid var(--rule); }
+        #part .bc-episode, #part .bc-steps { --pad: 14px; }
+        .row { gap: 6px; }
+        .row small { width: 54px; font-size: 15px; }
+    }
+    @media (max-width: 390px) {
+        .tools { gap: 6px; font-size: 14px; }
+        .tools .code { letter-spacing: 0; }
+        .search { padding: 0 9px; gap: 6px; font-size: 16px; }
+    }
+</style>
+</head>
+<body>
+<main>
+    <header>
+        <div class="tools">
+            <a href="#questions" class="code">ECON 0150 <span>· Fall 2026</span></a>
+            <a href="syllabus/Syllabus.pdf" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>Syllabus PDF</a>
+            <button id="theme" aria-label="Switch to dark mode">
+                <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></svg>
+                <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+            </button>
+        </div>
+        <h1 class="title">Economic Data Analysis</h1>
+        <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="find" type="search" placeholder="Search questions, topics or files" aria-label="Search questions and course materials" autocomplete="off">
+        </label>
+    </header>
+    <nav aria-label="Course">
+        <a href="#questions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-6 4V5a1 1 0 0 1 1-1Z"/><path d="M10 9a2 2 0 1 1 3 1.7q-1 .5-1 1M12 14h.01"/></svg>Questions</a>
+        <a href="#materials"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q4-2 9 1 5-3 9-1v14q-4-2-9 1-5-3-9-1ZM12 6v14"/></svg>Materials</a>
+        <a href="#dates"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h2m3 0h2m-7 3h2"/></svg>Dates</a>
+        <a href="#hours"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Office hours</a>
+    </nav>
+    <p role="status" id="status" hidden></p>
+    <section id="questions" aria-label="Questions">
+        <details open data-keywords="submit upload turn in assignment homework canvas submissions">
+            <summary>Where do I turn in my work?</summary>
+            <div>
+                <p>Submit assignments and see your graded work in <a href="https://www.gradescope.com/" target="_blank" rel="noopener">Gradescope ↗</a>. Find notes, recordings, exercises and homework in <a href="#materials">Materials</a>. Check Canvas for announcements.</p>
+            </div>
+        </details>
+        <details data-keywords="late missed deadline absence make up makeup sick due extensions">
+            <summary>Can I get an extension?</summary>
+            <div>
+                <p>For homework, <a href="mailto:taylorjweidman@pitt.edu?subject=ECON%200150%20homework%20extension">email Taylor</a> <strong>before the deadline</strong> for a no-questions-asked extension through midnight on Sunday.</p>
+                <p>For other work, ask before the due date. Missed work cannot be made up after the fact. <a href="#dates">Check assignment dates</a>.</p>
+            </div>
+        </details>
+        <details data-keywords="grades grading weight lowest dropped drops points scores">
+            <summary>How is my grade calculated?</summary>
+            <div>
+                <div class="weights"><span><b>10%</b>Exercises</span><span><b>10%</b>Homework</span><span><b>50%</b>MiniExams</span><span><b>30%</b>Final Project</span></div>
+                <p>Three exercises and three homeworks are dropped automatically. Your two highest MiniExam scores each count for 15%, the third for 10%, and the last two for 5% each.</p>
+            </div>
+        </details>
+        <details data-keywords="office hours help teaching assistants contact tutor email instructor">
+            <summary>Who can help me with homework?</summary>
+            <div>Kayla and Olga, the undergraduate TAs, are a good first stop. You can also visit Taylor or the graduate TAs. <a href="#hours">See drop-in hours and rooms</a>.</div>
+        </details>
+        <details data-keywords="miss class absent absence lecture catch up recordings video">
+            <summary>I missed class. How do I catch up?</summary>
+            <div>Find the topic in <a href="#materials">Materials</a> to review the recording, notes and exercise where available. Exercises are due the day of class. Three are dropped automatically. Missed work cannot be made up after the fact.</div>
+        </details>
+        <details data-keywords="exam test open book cheat sheet notes allowed calculator study practice demo">
+            <summary>What can I bring to a MiniExam?</summary>
+            <div>
+                <p>You can use your notes, the textbook and a calculator. No other electronic materials are allowed. The work must be your own.</p>
+                <p>The five MiniExams are non-cumulative. <a href="#dates">Find a MiniExam and its practice demo</a>.</p>
+            </div>
+        </details>
+        <details data-keywords="due class attendance friday exercise homework schedule">
+            <summary>When is the work due?</summary>
+            <div>Exercises are due the day of class. Homework is usually due Friday at 5 PM, with exceptions. <a href="#dates">See the dates for each assignment</a>.</div>
+        </details>
+        <details data-keywords="partner group presentation paper replication code">
+            <summary>What goes into the final project?</summary>
+            <div>Work on your own or with a partner. Build on the five Part Projects, present during the final exam period and submit your paper by the end of finals week. <a href="#final-project">See the requirements, data sources and template</a>.</div>
+        </details>
+        <details data-keywords="collaboration chatgpt integrity policy cheating artificial intelligence">
+            <summary>Can I work with others or use AI?</summary>
+            <div>Group work on homework is encouraged. You can use AI as a tutor. Your work must be your own. Cite your sources and do not copy. MiniExams have separate restrictions on electronic materials.</div>
+        </details>
+        <details data-keywords="required software resources books colab coding">
+            <summary>Do I need a textbook or programming experience?</summary>
+            <div>Textbooks are optional. We use Excel and Python, and no prior experience is required. The <a href="syllabus/Syllabus.pdf" target="_blank" rel="noopener">syllabus</a> lists optional readings.</div>
+        </details>
+        <details data-keywords="drs accessibility disability services accommodations">
+            <summary>How do I request accommodations?</summary>
+            <div>Contact <a href="mailto:taylorjweidman@pitt.edu">Taylor</a> and <a href="mailto:drsrecep@pitt.edu">Disability Resources and Services</a> as early as possible. DRS is in 140 William Pitt Union. Call 412-648-7890 or 412-228-5347 for ASL users.</div>
+        </details>
+    </section>
+    <section id="materials" aria-label="Materials" hidden>
+        <details data-keywords="part 0 framework start">
+            <summary>Part 0 | Framework</summary>
+            <div>What is economic data analysis?
+                <div class="files">
+                    <a class="download-link" href="https://www.youtube.com/watch?v=JN5xOe1lV-E">Video</a>
+                    <a class="download-link" href="parts/part-0/concept_0.pdf">Slides</a>
+                    <a class="download-link" href="parts/part-0/concept_0.html">Interactive</a>
+                    <a class="download-link" href="parts/part-0/Notes_0.pdf">Notes</a>
+                    <a class="download-link" href="https://colab.research.google.com/github/tayweid/econ0150/blob/main/parts/part-0/Exercise_0.ipynb">Exercise</a>
+                    <a class="download-link" href="data/dataset1.csv">Dataset</a>
+                </div>
+            </div>
+        </details>
+        <div id="outline"></div>
+        <a class="row" href="projects.html" target="_blank" rel="noopener">Final project examples</a>
+    </section>
+    <section id="dates" aria-label="Dates" hidden></section>
+    <section id="hours" aria-label="Office hours" hidden>
+        <h2 class="eyebrow">Drop in · No appointment needed</h2>
+        <div class="hours">
+            <div>
+                <h3>Wednesday</h3>
+                <p>10 AM–noon<strong>Kayla Onyango</strong><span>UTA · 4923 Posvar</span></p>
+                <p>2:30–3:30 PM<strong>Taylor Weidman</strong><span>Instructor · 4702 Posvar</span></p>
+            </div>
+            <div>
+                <h3>Thursday</h3>
+                <p>2:30–3:30 PM<strong>Taylor Weidman</strong><span>Instructor · 4702 Posvar</span></p>
+            </div>
+            <div>
+                <h3>Friday</h3>
+                <p>1:30–3:30 PM<strong>Jillian Zirnhelt &amp; Arifah Hasanbasri</strong><span>TAs · 4911 Posvar</span></p>
+                <p>1:30–3:30 PM<strong>Olga Tseytlin</strong><span>UTA · 4923 Posvar</span></p>
+            </div>
+        </div>
+        <details>
+            <summary>How do I contact the teaching team?</summary>
+            <div>
+                <p>Taylor Weidman · <a href="mailto:taylorjweidman@pitt.edu">taylorjweidman@pitt.edu</a></p>
+                <p>Jillian Zirnhelt · <a href="mailto:JIZ320@pitt.edu">JIZ320@pitt.edu</a></p>
+                <p>Arifah Hasanbasri · <a href="mailto:ARH205@pitt.edu">ARH205@pitt.edu</a></p>
+            </div>
+        </details>
+    </section>
+    <section id="part" aria-label="Part materials" hidden></section>
+    <section id="matches" aria-label="Matching materials" hidden></section>
+    <noscript>Enable JavaScript for search and course materials. The syllabus PDF has the complete course policies.</noscript>
+</main>
+<script src="course-content.yaml.js"></script>
+<script src="../tayweid.github.io/course-assets/js-yaml.min.js"></script>
+<script src="../tayweid.github.io/course-assets/course-schema.js"></script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const find = byId('find');
+const theme = byId('theme');
+theme.onclick = () => {
+    const dark = document.documentElement.dataset.theme === 'light';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+};
+
+function node(tag, text, className) {
+    const child = document.createElement(tag);
+    if (text) child.textContent = text;
+    if (className) child.className = className;
+    return child;
+}
+
+function row(target, label, title, description) {
+    const link = node('a', '', 'row');
+    link.href = '#' + target;
+    const name = node('span', title);
+    if (description) name.append(node('em', description));
+    link.append(node('small', label), name);
+    return link;
+}
+
+function resource(file, label) {
+    const link = node('a', label, 'download-link');
+    link.href = file;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    return link;
+}
+
+function files(parent, links = [], video) {
+    const group = node('div', '', 'files');
+    if (video) group.append(resource('https://www.youtube.com/watch?v=' + video, 'Video ↗'));
+    for (const item of links) group.append(resource(item.file, item.label));
+    if (group.childElementCount) parent.append(group);
+}
+document.querySelectorAll('#materials .files a').forEach(link => {
+    link.target = '_blank';
+    link.rel = 'noopener';
+});
+
+const sections = new Map();
+const parts = new Map();
+const schedule = [];
+const today = new Date().toLocaleDateString('sv-SE');
+const shortDate = date => new Date(date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+
+function readCourse() {
+    const { course, errors } = CourseSchema.validate(jsyaml.load(window.COURSE_CONTENT_YAML, { maxDepth: 100 }));
+    if (errors.length) throw new Error(errors[0]);
+    for (const [id, part] of Object.entries(course.parts)) {
+        const route = 'part-' + id;
+        const entries = [];
+        parts.set(route, { id, part, entries });
+        byId('outline').append(row(route, 'Part ' + id, part.title, part.tagline));
+        for (const section of part.sections) {
+            const exam = section.checkpoint;
+            const project = section.project;
+            const key = project ? project.id : exam ? 'miniexam-' + id : CourseSchema.blockElementId(section.block);
+            const title = project ? project.title : exam ? 'MiniExam ' + id : 'Block ' + section.block + ' | ' + section.title;
+            const entry = { route, key, title, section, id };
+            sections.set(key, entry);
+            entries.push(entry);
+            if (exam) schedule.push({ key, title, date: exam.date, note: exam.when || 'In class' });
+            for (const step of section.steps || []) {
+                const mode = CourseSchema.releaseMode(course, 'post', step.kind, step);
+                if (!CourseSchema.released(mode, step.date, today)) step.links = [];
+                if (step.date) schedule.push({ key, title: step.name, date: step.date, note: step.due });
+            }
+        }
+    }
+    schedule.sort((a, b) => (a.date || 'z').localeCompare(b.date || 'z'));
+    let heading;
+    for (const event of schedule) {
+        const month = event.date ? new Date(event.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' }) : 'No date listed';
+        if (month !== heading) byId('dates').append(node('h2', month, 'eyebrow'));
+        heading = month;
+        const day = event.date ? shortDate(event.date) : '—';
+        const time = event.note?.match(/at (\d+(?::\d+)?\s*[ap]m)/i)?.[1];
+        byId('dates').append(row(event.key, day, event.title, time || (event.date && event.note === 'In class' ? event.note : '')));
+    }
+}
+
+// Use the shared row-card styles, keeping the names of datasets and notebooks visible.
+function renderSection({ key, title, section, id }) {
+    const article = node('article');
+    article.id = key;
+    article.tabIndex = -1;
+    const { checkpoint, project } = section;
+    const content = checkpoint || project || section;
+    article.append(node('h3', title, 'subtitle'), node('p', content.description));
+    if (project) {
+        for (const prompt of project.prompts) {
+            const line = node('p');
+            line.append(node('strong', prompt.label + ' '), prompt.text);
+            article.append(line);
+        }
+        const list = node('ol');
+        for (const text of project.requirements) list.append(node('li', text));
+        article.append(list);
+        files(article, project.links);
+        return article;
+    }
+
+    const episode = checkpoint ? checkpoint.demo : section.episode;
+    const wrap = node('div', '', 'bc-wrap');
+    const card = node('div', '', 'bc bc-named');
+    const panel = node('div', '', 'bc-episode');
+    if (episode.video) {
+        const video = resource('https://www.youtube.com/watch?v=' + episode.video);
+        video.className = 'bc-still';
+        video.setAttribute('aria-label', 'Play ' + episode.name);
+        const image = node('img');
+        image.alt = '';
+        image.loading = 'lazy';
+        image.onerror = () => image.remove();
+        image.src = 'https://img.youtube.com/vi/' + episode.video + '/mqdefault.jpg';
+        video.append(image, node('span', '', 'bc-play'));
+        panel.append(video);
+    }
+    const head = node('div', '', 'bc-ephead');
+    head.append(node('h4', episode.name, 'bc-epname'), node('span', episode.description, 'bc-epdesc'));
+    if (!checkpoint) files(head, episode.links);
+    panel.append(head);
+
+    const steps = [...(content.steps || [])];
+    if (checkpoint) {
+        steps.push({ name: 'Demo ' + id, links: episode.links }, ...(checkpoint.extras || []),
+            { name: title, links: checkpoint.links, sub: checkpoint.when || (checkpoint.date && shortDate(checkpoint.date)) });
+    }
+    const path = node('ol', '', 'bc-steps');
+    steps.forEach((step, index) => {
+        const item = node('li', '', index + 1 === steps.length ? 'bc-step' : 'bc-step bc-to-next');
+        const body = node('div', '', 'bc-head');
+        body.append(node('h4', step.name, 'bc-name'));
+        if (step.sub || step.description) body.append(node('small', step.sub || step.description));
+        if (step.due) body.append(node('small', 'Due ' + step.due));
+        files(body, step.links, step.video);
+        item.append(node('span', '', 'bc-dot'), body);
+        path.append(item);
+    });
+    card.append(panel, path);
+    wrap.append(card);
+    article.append(wrap);
+    return article;
+}
+
+function renderPart(route) {
+    const { id, part, entries } = parts.get(route);
+    const panel = byId('part');
+    const title = node('h2', 'Part ' + id + ' | ' + part.title);
+    title.tabIndex = -1;
+    panel.replaceChildren(title, node('i', part.tagline, 'subtitle-text'), node('p', part.introduction));
+    const jumps = node('div', '', 'files');
+    for (const entry of entries) {
+        const jump = node('a', entry.section.nav || entry.title, 'download-link');
+        jump.href = '#' + entry.key;
+        jumps.append(jump);
+    }
+    panel.append(jumps, ...entries.map(renderSection));
+    panel.dataset.route = route;
+}
+
+const questions = [...document.querySelectorAll('#questions details')];
+let savedOpen;
+const tabs = [...document.querySelectorAll('nav a')];
+const panels = [...document.querySelectorAll('main > section')];
+function show(...ids) {
+    for (const panel of panels) panel.hidden = !ids.includes(panel.id);
+    for (const tab of tabs) {
+        const active = ids.length === 1 && tab.hash === '#' + (ids[0] === 'part' ? 'materials' : ids[0]);
+        if (active) tab.setAttribute('aria-current', 'page');
+        else tab.removeAttribute('aria-current');
+    }
+}
+
+function navigate() {
+    const key = location.hash.slice(1);
+    const route = sections.get(key)?.route || key;
+    find.value = '';
+    byId('status').hidden = true;
+    for (const question of questions) {
+        question.hidden = false;
+        if (savedOpen) question.open = savedOpen.has(question);
+    }
+    savedOpen = null;
+    if (key === 'framework') {
+        show('materials');
+        byId('materials').querySelector('details').open = true;
+    } else if (parts.has(route)) {
+        if (byId('part').dataset.route !== route) renderPart(route);
+        show('part');
+        const target = sections.has(key) ? byId(key) : byId('part').querySelector('h2');
+        target.focus({ preventScroll: true });
+        if (sections.has(key)) {
+            target.scrollIntoView();
+            return;
+        }
+    } else {
+        show(tabs.some(tab => tab.hash === '#' + key) ? key : 'questions');
+    }
+    window.scrollTo(0, 0);
+}
+
+// A query spans all views. Links stay ordinary fragments for Back and direct access.
+function searchableText(item) {
+    if (typeof item === 'string') return item;
+    if (!item || typeof item !== 'object') return '';
+    return Object.entries(item)
+        .filter(([name]) => name !== 'file' && name !== 'icon')
+        .map(([name, value]) => name === 'video' ? 'video recording' : searchableText(value))
+        .join(' ');
+}
+function search() {
+    if (!find.value.trim()) {
+        navigate();
+        find.focus({ preventScroll: true });
+        window.scrollTo(0, 0);
+        return;
+    }
+    if (!savedOpen) savedOpen = new Set(questions.filter(q => q.open));
+    const words = text => text.toLowerCase()
+        .replace(/\bhw\b/g, 'homework')
+        .replace(/\bmini[ -]?exam/g, 'miniexam')
+        .match(/[a-z]+|\d+(?:\.\d+)?/g) || [];
+    const skip = ['a', 'an', 'the', 'i', 'my', 'is', 'do', 'can', 'get', 'how', 'what', 'where', 'when', 'to'];
+    const terms = words(find.value).filter(word => !skip.includes(word));
+    const matches = text => {
+        const candidates = words(text);
+        return terms.length && terms.every(term => candidates.some(word => term === 'grades' ? word === term : word.startsWith(term)));
+    };
+    const results = byId('matches');
+    results.replaceChildren();
+    show('questions', 'matches');
+    let count = 0;
+    for (const question of questions) {
+        question.hidden = !matches(question.textContent + ' ' + question.dataset.keywords);
+        if (!question.hidden) count++;
+    }
+    for (const question of questions) question.open = count === 1 && !question.hidden;
+    const add = (...args) => {
+        results.append(row(...args));
+        count++;
+    };
+    if (matches('office hours help ' + byId('hours').textContent)) add('hours', 'Help', 'Office hours and contacts');
+    if (matches('dates schedule deadlines due calendar homework miniexams exams')) add('dates', 'Dates', 'Homework and MiniExams');
+    if (matches(byId('materials').querySelector('details').textContent)) add('framework', 'Part 0', 'Framework');
+    if (matches('final project examples')) {
+        results.append(byId('materials').lastElementChild.cloneNode(true));
+        count++;
+    }
+    for (const [route, { id, part }] of parts) {
+        if (matches('Part ' + id + ' ' + part.title + ' ' + part.tagline)) add(route, 'Part ' + id, part.title);
+    }
+    for (const { id, key, title, section } of sections.values()) {
+        if (matches(title + ' ' + searchableText(section) + (section.checkpoint ? ' exam practice' : ''))) add(key, 'Part ' + id, title);
+    }
+    const status = byId('status');
+    status.hidden = false;
+    status.textContent = count ? count + (count === 1 ? ' result' : ' results') : 'No matches. Try “extension”, “grades” or “sampling”.';
+}
+
+try {
+    readCourse();
+} catch (error) {
+    console.error(error);
+    for (const id of ['dates', 'materials']) byId(id).append(node('p', 'Course data unavailable. Open the preview beside the course files and shared site checkout.'));
+}
+find.addEventListener('input', search);
+window.addEventListener('hashchange', navigate);
+document.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (link?.hash && link.hash === location.hash && link.target !== '_blank') {
+        event.preventDefault();
+        navigate();
+    }
+});
+navigate();
+</script>
+</body>
+</html>
